@@ -53,7 +53,7 @@ export default function HomePage() {
     description:
       "Professional chauffeured car rental service and bespoke private tours across Rajasthan and the Golden Triangle for international travelers.",
     telephone: "+918529224760",
-    email: "autistaprivatoindia@gmail.com",
+    email: "contact@indiawithdriver.com",
     priceRange: "€€",
     address: {
       "@type": "PostalAddress",
@@ -519,7 +519,7 @@ export default function HomePage() {
             </a>
 
             <a
-              href="mailto:autistaprivatoindia@gmail.com"
+              href="mailto:contact@indiawithdriver.com"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-emerald-700/60 hover:bg-emerald-700 text-white font-semibold text-sm border border-emerald-400/30 transition-all"
             >
               <span>Send an Email</span>

@@ -38,7 +38,7 @@ export function AboutUsView() {
       "@type": "TravelAgency",
       name: "India with Driver (Private Driver India)",
       telephone: "+918529224760",
-      email: "autistaprivatoindia@gmail.com",
+      email: "contact@indiawithdriver.com",
       url: "https://www.indiawithdriver.com/about-us",
       image: "https://www.indiawithdriver.com/images/brand-logo.jpg",
       priceRange: "$$",
@@ -493,7 +493,7 @@ export function ContactView() {
       "@type": "TravelAgency",
       name: "Private Driver India",
       telephone: "+918529224760",
-      email: "autistaprivatoindia@gmail.com",
+      email: "contact@indiawithdriver.com",
       address: {
         "@type": "PostalAddress",
         streetAddress: "C 8/82, 3rd Floor, East Of Kailash, Sriniwaspuri",
@@ -561,13 +561,13 @@ export function ContactView() {
                 </a>
 
                 <a
-                  href="mailto:autistaprivatoindia@gmail.com"
+                  href="mailto:contact@indiawithdriver.com"
                   className="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 hover:bg-slate-100 transition-colors"
                 >
                   <Mail className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold text-slate-900 block">Direct Email</span>
-                    <span className="text-slate-600">autistaprivatoindia@gmail.com</span>
+                    <span className="text-slate-600">contact@indiawithdriver.com</span>
                   </div>
                 </a>
 
