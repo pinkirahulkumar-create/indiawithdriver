@@ -18,6 +18,7 @@ export default function InquiryForm({ defaultTourTitle }: InquiryFormProps) {
   const [notes, setNotes] = useState("");
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState<"idle" | "sent" | "error">("idle");
+  const [errorMsg, setErrorMsg] = useState("");
 
   const handleWhatsAppSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -28,18 +29,17 @@ export default function InquiryForm({ defaultTourTitle }: InquiryFormProps) {
 
   const handleEmailSubmit = async () => {
     if (!name.trim() || !phone.trim() || !email.trim()) {
+      setErrorMsg("Please fill in your name, phone, and email address.");
       setStatus("error");
       return;
     }
     setSending(true);
     setStatus("idle");
+    setErrorMsg("");
     try {
-      const res = await fetch("https://formsubmit.co/ajax/contact@indiawithdriver.com", {
+      const res = await fetch("/api/inquiry", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           name,
           phone,
@@ -48,14 +48,19 @@ export default function InquiryForm({ defaultTourTitle }: InquiryFormProps) {
           dates: dates || "Not specified",
           passengers,
           notes: notes || "None",
-          _subject: `New Tour Inquiry — ${tour} (${name})`,
-          _template: "table",
-          _captcha: "false",
         }),
       });
-      if (!res.ok) throw new Error("Failed");
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        throw new Error(data?.error || "Unable to send email right now. Please use WhatsApp.");
+      }
       setStatus("sent");
-    } catch {
+    } catch (err) {
+      setErrorMsg(
+        err instanceof Error && err.message
+          ? err.message
+          : "Unable to send email right now. Please use WhatsApp."
+      );
       setStatus("error");
     } finally {
       setSending(false);
@@ -180,7 +185,7 @@ export default function InquiryForm({ defaultTourTitle }: InquiryFormProps) {
         )}
         {status === "error" && (
           <div className="p-3 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-medium">
-            Please fill in your name, phone, and email — or use the WhatsApp button below for instant support.
+            {errorMsg || "Unable to send email right now. Please use the WhatsApp button below for instant support."}
           </div>
         )}
 
