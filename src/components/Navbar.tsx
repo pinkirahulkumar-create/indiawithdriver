@@ -49,29 +49,21 @@ export default function Navbar() {
       </div>
 
       {/* Main Navigation Bar */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Brand Logo */}
-        <Link href="/" className="flex items-center gap-3 group shrink-0">
+        <Link href="/" className="flex items-center group shrink-0">
           <Image
             src="/images/india-with-driver-logo.jpg"
             alt="India with Driver Logo"
-            width={132}
-            height={88}
+            width={160}
+            height={106}
             priority
             className="h-14 sm:h-16 w-auto object-contain group-hover:scale-105 transition-transform"
           />
-          <div className="hidden sm:block">
-            <span className="text-xl sm:text-2xl font-serif font-bold text-slate-900 tracking-tight block leading-tight">
-              India with <span className="text-amber-600 italic">Driver</span>
-            </span>
-            <span className="text-[10px] font-sans font-semibold text-slate-400 uppercase tracking-widest block">
-              Explore India &middot; Travel with Trust
-            </span>
-          </div>
         </Link>
 
         {/* Desktop Nav Links */}
-        <nav className="hidden lg:flex items-center gap-3.5 xl:gap-6 text-[13px] xl:text-sm font-medium text-slate-700 whitespace-nowrap">
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-6 text-[13px] xl:text-sm font-medium text-slate-700 whitespace-nowrap">
           <Link href="/" className="hover:text-amber-600 transition-colors whitespace-nowrap">
             Home
           </Link>
@@ -126,14 +118,14 @@ export default function Navbar() {
         </nav>
 
         {/* CTA & Mobile Toggle */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 shrink-0">
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-emerald-600 via-emerald-700 to-teal-800 hover:from-emerald-500 hover:to-teal-700 text-white font-semibold text-xs shadow-md shadow-emerald-900/15 hover:scale-[1.02] transition-all"
+            className="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-gradient-to-r from-emerald-600 via-emerald-700 to-teal-800 hover:from-emerald-500 hover:to-teal-700 text-white font-semibold text-xs whitespace-nowrap shrink-0 shadow-md shadow-emerald-900/15 hover:scale-[1.02] transition-all"
           >
-            <MessageCircle className="w-4 h-4 text-emerald-200" />
+            <MessageCircle className="w-4 h-4 text-emerald-200 shrink-0" />
             <span>WhatsApp Quote</span>
           </a>
 
