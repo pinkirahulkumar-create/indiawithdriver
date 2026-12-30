@@ -73,7 +73,7 @@ export default function GalleryView() {
   }, [selectedItemIndex]);
 
   const getWhatsAppUrl = (item: GalleryItem) => {
-    const text = `Hello Autista Privato India, I saw your photo of "${item.title}" in ${item.location} on your website photo gallery. I would like information and a private chauffeur quote to visit this destination.`;
+    const text = `Hello India with Driver, I saw your photo of "${item.title}" in ${item.location} on your website photo gallery. I would like information and a private chauffeur quote to visit this destination.`;
     return `https://wa.me/918529224760?text=${encodeURIComponent(text)}`;
   };
 

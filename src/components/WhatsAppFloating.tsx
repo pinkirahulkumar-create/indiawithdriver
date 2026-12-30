@@ -18,7 +18,7 @@ export default function WhatsAppFloating() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Contact Autista Privato India on WhatsApp"
+        aria-label="Contact India with Driver on WhatsApp"
         className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white flex items-center justify-center shadow-2xl shadow-emerald-950/60 hover:scale-110 active:scale-95 transition-all duration-300 border-2 border-white cursor-pointer"
       >
         {/* Animated Ping Ring */}

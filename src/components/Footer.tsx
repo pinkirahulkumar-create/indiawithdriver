@@ -124,7 +124,7 @@ export default function Footer() {
                   href="https://www.facebook.com/profile.php?id=61562343674477"
                   target="_blank"
                   rel="noopener noreferrer"
-                  title="Follow Autista Privato India on Facebook"
+                  title="Follow India with Driver on Facebook"
                   className="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors text-[11px] font-semibold border border-slate-700/60"
                 >
                   Facebook
@@ -133,7 +133,7 @@ export default function Footer() {
                   href="https://www.instagram.com/autistaprivatoindia"
                   target="_blank"
                   rel="noopener noreferrer"
-                  title="Follow Autista Privato India on Instagram"
+                  title="Follow India with Driver on Instagram"
                   className="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors text-[11px] font-semibold border border-slate-700/60"
                 >
                   Instagram

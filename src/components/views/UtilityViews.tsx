@@ -31,12 +31,12 @@ export function AboutUsView() {
   const aboutSchema = {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    name: "About Us - Autista Privato India | Private Driver in India",
+    name: "About Us - India with Driver | Private Driver in India",
     description:
       "Premier chauffeured car rental and bespoke overland tour agency across Rajasthan, the Golden Triangle, and North India for international travelers. Over 12 years of road experience, licensed commercial fleet, and 100% transparent tailor-made quotes.",
     mainEntity: {
       "@type": "TravelAgency",
-      name: "Autista Privato India (Private Driver India)",
+      name: "India with Driver (Private Driver India)",
       telephone: "+918529224760",
       email: "autistaprivatoindia@gmail.com",
       url: "https://www.indiawithdriver.com/about-us",
@@ -107,7 +107,7 @@ export function AboutUsView() {
               Premier Chauffeured Travel in India · Established 2014
             </span>
             <h1 className="text-3xl sm:text-5xl font-serif font-bold text-white tracking-tight leading-tight">
-              About Us: Autista Privato India
+              About Us: India with Driver
             </h1>
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-light">
               Over a decade of providing international travelers with safe, authentic, and tailor-made chauffeur-driven journeys across Rajasthan, the Golden Triangle, and North India.
@@ -157,7 +157,7 @@ export function AboutUsView() {
             </h2>
             <div className="text-slate-600 text-sm sm:text-base leading-relaxed space-y-4">
               <p>
-                <strong>Autista Privato India</strong> was established with a single, uncompromising purpose: to give international visitors an authentic, relaxing, and profoundly safe way to explore India without aggressive commercial shopping traps, stressful taxi cartels, or unpredictable hidden expenses.
+                <strong>India with Driver</strong> was established with a single, uncompromising purpose: to give international visitors an authentic, relaxing, and profoundly safe way to explore India without aggressive commercial shopping traps, stressful taxi cartels, or unpredictable hidden expenses.
               </p>
               <p>
                 What began as a boutique private chauffeur initiative in New Delhi has grown into one of North India&apos;s most dependable travel partners, trusted by discerning visitors from Italy, the United States, the United Kingdom, France, Germany, Spain, and Australia.
@@ -396,7 +396,7 @@ export function AboutUsView() {
                 </a>
               </h2>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed font-light">
-                Autista Privato India&apos;s high-performance web platform, real-time fleet coordination infrastructure, dynamic tour itinerary engine, and secure international guest reservation system are custom-architected, engineered, and maintained by{" "}
+                India with Driver&apos;s high-performance web platform, real-time fleet coordination infrastructure, dynamic tour itinerary engine, and secure international guest reservation system are custom-architected, engineered, and maintained by{" "}
                 <a
                   href="https://www.jayanticybernetics.in/"
                   target="_blank"
@@ -663,7 +663,7 @@ export function GenericRegionalTourView({
     touristType: ["Family", "Couple", "Solo Traveler", "Cultural Explorer"],
     provider: {
       "@type": "TravelAgency",
-      name: "Autista Privato India",
+      name: "India with Driver",
       url: "https://www.indiawithdriver.com/",
       address: {
         "@type": "PostalAddress",

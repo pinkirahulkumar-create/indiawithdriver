@@ -5,7 +5,7 @@ import { GALLERY_ITEMS } from "@/data/gallery";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "India Travel Photo Gallery | Autista Privato India",
+    absolute: "India Travel Photo Gallery | India with Driver",
   },
   description:
     "Browse 32 curated photos from Rajasthan forts, Taj Mahal sunrises, Thar Desert safaris, Varanasi ghats, and our private chauffeur fleet across India.",
@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     canonical: "https://www.indiawithdriver.com/gallery",
   },
   openGraph: {
-    title: "India Travel Photo Gallery | Autista Privato India",
+    title: "India Travel Photo Gallery | India with Driver",
     description:
       "Explore curated travel sights, royal forts, desert dunes, and luxury chauffeur vehicles in India.",
     url: "https://www.indiawithdriver.com/gallery",
-    siteName: "Autista Privato India",
+    siteName: "India with Driver",
     images: [
       {
         url: "https://www.indiawithdriver.com/images/tour/taj-mahal.webp",
@@ -35,13 +35,13 @@ export default function GalleryPage() {
   const gallerySchema = {
     "@context": "https://schema.org",
     "@type": "ImageGallery",
-    name: "Autista Privato India - Curated Travel Photo Gallery",
+    name: "India with Driver - Curated Travel Photo Gallery",
     description:
       "A photographic collection of iconic Indian monuments, Rajasthan fortresses, desert safaris, and luxury chauffeur fleet.",
     url: "https://www.indiawithdriver.com/gallery",
     publisher: {
       "@type": "Organization",
-      name: "Autista Privato India",
+      name: "India with Driver",
       url: "https://www.indiawithdriver.com/",
       logo: "https://www.indiawithdriver.com/images/brand-logo.webp",
     },

@@ -24,9 +24,9 @@ export const metadata: Metadata = {
     "chauffeur service north india",
     "delhi agra jaipur private car driver"
   ],
-  authors: [{ name: "Autista Privato India" }],
-  creator: "Autista Privato India",
-  publisher: "Autista Privato India",
+  authors: [{ name: "India with Driver" }],
+  creator: "India with Driver",
+  publisher: "India with Driver",
   icons: {
     icon: [
       { url: "/favicon.ico" },
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://www.indiawithdriver.com/",
-    siteName: "Autista Privato India",
+    siteName: "India with Driver",
     title: "Private Driver India | Rajasthan & Golden Triangle",
     description:
       "Explore North India in comfort with a private air-conditioned vehicle and licensed English-speaking chauffeur for Rajasthan and Golden Triangle tours.",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
         url: "/images/india-with-driver-logo.jpg",
         width: 800,
         height: 800,
-        alt: "Autista Privato India - Private Driver in India",
+        alt: "India with Driver - Private Driver in India",
       },
     ],
   },
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
 const agencySchema = {
   "@context": "https://schema.org",
   "@type": "TravelAgency",
-  name: "Autista Privato India",
+  name: "India with Driver",
   alternateName: "Private Driver India",
   url: "https://www.indiawithdriver.com/",
   logo: "https://www.indiawithdriver.com/images/india-with-driver-logo.jpg",

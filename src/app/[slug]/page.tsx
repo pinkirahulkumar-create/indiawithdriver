@@ -368,7 +368,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   // Utility Defaults
   if (clean === "about-us") {
-    const seoTitle = "About Autista Privato India | Private Chauffeur";
+    const seoTitle = "About India with Driver | Private Chauffeur";
     const seoDesc =
       "Meet Private Driver India, your licensed chauffeured car rental and Rajasthan tour specialist with 12+ years experience & 24/7 concierge help.";
     return {

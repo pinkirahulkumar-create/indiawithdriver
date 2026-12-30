@@ -30,7 +30,7 @@ export default function IntercityHubView() {
     url: "https://www.indiawithdriver.com/india-intercity-car-transfer-private-driver",
     brand: {
       "@type": "Brand",
-      name: "Autista Privato India",
+      name: "India with Driver",
     },
     aggregateRating: {
       "@type": "AggregateRating",
