@@ -16,12 +16,50 @@ export default function InquiryForm({ defaultTourTitle }: InquiryFormProps) {
   const [dates, setDates] = useState("");
   const [passengers, setPassengers] = useState("2 Persons");
   const [notes, setNotes] = useState("");
+  const [sending, setSending] = useState(false);
+  const [status, setStatus] = useState<"idle" | "sent" | "error">("idle");
 
   const handleWhatsAppSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const text = `*PRIVATE DRIVER INDIA - TOUR INQUIRY*%0A%0A*Name:* ${name}%0A*WhatsApp / Phone:* ${phone}%0A*Email:* ${email}%0A*Selected Tour:* ${tour}%0A*Travel Dates:* ${dates}%0A*Passengers:* ${passengers}%0A*Special Requests:* ${notes || "None"}`;
+    const text = `*INDIA WITH DRIVER - TOUR INQUIRY*%0A%0A*Name:* ${name}%0A*WhatsApp / Phone:* ${phone}%0A*Email:* ${email}%0A*Selected Tour:* ${tour}%0A*Travel Dates:* ${dates}%0A*Passengers:* ${passengers}%0A*Special Requests:* ${notes || "None"}`;
     const url = `https://wa.me/918529224760?text=${text}`;
     window.open(url, "_blank");
+  };
+
+  const handleEmailSubmit = async () => {
+    if (!name.trim() || !phone.trim() || !email.trim()) {
+      setStatus("error");
+      return;
+    }
+    setSending(true);
+    setStatus("idle");
+    try {
+      const res = await fetch("https://formsubmit.co/ajax/contact@indiawithdriver.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          phone,
+          email,
+          tour,
+          dates: dates || "Not specified",
+          passengers,
+          notes: notes || "None",
+          _subject: `New Tour Inquiry — ${tour} (${name})`,
+          _template: "table",
+          _captcha: "false",
+        }),
+      });
+      if (!res.ok) throw new Error("Failed");
+      setStatus("sent");
+    } catch {
+      setStatus("error");
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -135,13 +173,36 @@ export default function InquiryForm({ defaultTourTitle }: InquiryFormProps) {
           ></textarea>
         </div>
 
-        <button
-          type="submit"
-          className="w-full flex items-center justify-center gap-2 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-lg hover:shadow-emerald-600/30 transition-all duration-300 cursor-pointer"
-        >
-          <MessageCircle className="w-5 h-5" />
-          <span>Get Instant WhatsApp Quote</span>
-        </button>
+        {status === "sent" && (
+          <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium">
+            Thank you! Your inquiry has been sent to our email team. We will reply shortly.
+          </div>
+        )}
+        {status === "error" && (
+          <div className="p-3 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-medium">
+            Please fill in your name, phone, and email — or use the WhatsApp button below for instant support.
+          </div>
+        )}
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button
+            type="button"
+            disabled={sending}
+            onClick={handleEmailSubmit}
+            className="w-full flex items-center justify-center gap-2 py-3.5 rounded-xl bg-[#0b1329] hover:bg-slate-800 disabled:opacity-60 text-white font-bold text-sm shadow-lg transition-all duration-300 cursor-pointer"
+          >
+            <Send className="w-4 h-4" />
+            <span>{sending ? "Sending..." : "Send Inquiry by Email"}</span>
+          </button>
+
+          <button
+            type="submit"
+            className="w-full flex items-center justify-center gap-2 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-lg hover:shadow-emerald-600/30 transition-all duration-300 cursor-pointer"
+          >
+            <MessageCircle className="w-5 h-5" />
+            <span>Instant WhatsApp Quote</span>
+          </button>
+        </div>
 
         <div className="flex items-center justify-center gap-4 text-[11px] text-slate-400 pt-2">
           <span className="flex items-center gap-1">
